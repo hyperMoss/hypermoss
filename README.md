@@ -7,21 +7,6 @@
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=hyperMoss&amp;theme=default_repocard&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="hyperMoss 仓库语言分布" height="160"/>
 </p>
 
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="java" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="python" width="7.7%" />
-  <img src="https://raw.githubusercontent.com/loks666/loks666/master/assets/animated/go.svg" alt="go" width="7.7%" />
-  <img src="https://raw.githubusercontent.com/loks666/loks666/master/assets/animated/rust.svg" alt="rust" width="7.7%" />
-  <img src="https://raw.githubusercontent.com/loks666/loks666/master/assets/animated/llm.svg" alt="llm" width="7.7%" />
-  <img src="https://raw.githubusercontent.com/loks666/loks666/master/assets/animated/pytorch.svg" alt="pytorch" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="react" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="docker" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="kubernetes" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="mysql" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/nginx-icon.svg" alt="nginx" width="7.7%" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="restapi" width="7.7%" />
-</p>
-
 <p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,go,py,html,css,js,nodejs,java,md,pytorch,tensorflow,flask,fastapi,express,qt,react,cmake,docker,git,linux,nginx,mysql,redis,sqlite,githubactions,heroku,vercel,visualstudio,vscode" alt="skills" /></p>
 
 ## Top Projects
